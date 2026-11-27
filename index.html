@@ -600,6 +600,67 @@
     }
 
   </style>
+
+  <style id="cintillo-legal">
+    .cintillo-beneficios {
+      position: fixed;
+      top: 64px;
+      left: 0;
+      right: 0;
+      z-index: 95;
+      background: rgba(15, 23, 42, 0.86);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(56, 189, 248, 0.3);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px 22px;
+      padding: 7px 16px;
+      color: #f0f9ff;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.2px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
+      pointer-events: none;
+    }
+    .cintillo-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+    }
+    .cintillo-badge {
+      background: rgba(56, 189, 248, 0.18);
+      border: 1px solid rgba(125, 211, 252, 0.4);
+      padding: 3px 10px;
+      border-radius: 20px;
+      color: #bae6fd;
+    }
+    .brujula-gmaps {
+      top: 112px !important;
+    }
+    #tarjeta {
+      top: 112px !important;
+    }
+    @media (max-width: 768px) {
+      .cintillo-beneficios {
+        top: 74px !important;
+        padding: 6px 10px !important;
+        gap: 5px 8px !important;
+        font-size: 0.68rem !important;
+      }
+      .cintillo-badge {
+        padding: 2px 8px !important;
+      }
+      .brujula-gmaps {
+        top: 126px !important;
+      }
+      #tarjeta {
+        top: auto !important;
+      }
+    }
+  </style>
 </head>
 <body>
   <header>
@@ -616,6 +677,11 @@
       <span><i class="dot-neon" style="background:#fda4af;box-shadow:0 0 8px #fb7185;"></i>Vendido (<b id="cnt-vend">0</b>)</span>
     </div>
   </header>
+  <div class="cintillo-beneficios">
+    <span class="cintillo-item cintillo-badge">⚡💧 Servicios Básicos: Luz, Agua, Desagüe y Veredas</span>
+    <span class="cintillo-item cintillo-badge">📜 Inscrito en SUNARP</span>
+    <span class="cintillo-item cintillo-badge">🏘️ Habilitación Urbana</span>
+  </div>
 
   <div id="visor">
     <div id="panzoom-area">
